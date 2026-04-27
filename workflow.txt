@@ -1,0 +1,5 @@
+Workflow:
+1. Create Purchase Order
+2. Validate Vendor and Material
+3. Save Order
+4. Display in ALV Report
